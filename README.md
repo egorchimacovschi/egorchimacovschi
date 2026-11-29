@@ -15,7 +15,7 @@ Politehnica University of Bucharest, Automation Control and Computers
 
 ### About
 
-Second-year student with a strong focus on software development and a particular interest in how software works beneath the surface. I work mostly in C and Python, and I am comfortable in Linux environments with Git, GCC and Make. My background spans object-oriented programming, data structures and algorithms, operating systems and numerical methods.
+Second-year student with a strong focus on software development and a particular interest in how software works beneath the surface. I work mostly in C, Java and Python, and I am comfortable in Linux environments with Git, GCC and Make. My background spans object-oriented programming, data structures and algorithms, operating systems and numerical methods, etc.
 
 ### Technologies
 
