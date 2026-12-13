@@ -15,7 +15,7 @@ Politehnica University of Bucharest, Automatic Control and Computers
 
 ### About
 
-Second-year student (graduating 2029) interested in systems programming and how software works beneath the surface. I work mostly in C, Java and Python on Linux.
+Second-year student interested in systems programming and how software works beneath the surface. I work mostly in C, Java and Python on Linux.
 
 Open to software engineering internships.
 
