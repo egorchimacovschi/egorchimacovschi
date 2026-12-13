@@ -55,7 +55,7 @@ Open to software engineering internships.
 
 [![](./header.svg)](https://github.com/egorchimacovschi)
 <!-- [![](./repositories.svg)](https://github.com/egorchimacovschi) -->
-[![](./acti_comm.svg)](https://github.com/egorchimacovschi)
+<!-- [![](./acti_comm.svg)](https://github.com/egorchimacovschi) -->
 [![](./iso_calendar.svg)](https://github.com/egorchimacovschi)
 
 </div>
